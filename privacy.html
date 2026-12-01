@@ -22,15 +22,45 @@
 
 <main class="doc">
   <h1>Privacy Policy</h1>
-  <p class="muted">Pastebook for Mac · Last updated 30 November 2026</p>
+  <p class="muted">Pastebook for Mac, iPhone and iPad · Last updated 1 December 2026</p>
 
   <p><strong>Short version:</strong> Pastebook doesn't collect, send or sell any of your data.
-  Everything it records stays on your Mac.</p>
+  Everything it records stays on your Mac, unless you turn on iCloud Sync, which keeps it in
+  your own private iCloud, encrypted.</p>
 
   <h2>What Pastebook stores</h2>
   <p>To work as a clipboard manager, Pastebook saves the text, images and file references you copy,
-  your snippets and your settings. These are stored only on your Mac, in the app's own folder.
+  your snippets and your settings. These are stored on your Mac, in the app's own folder (and in your iCloud only if you turn on iCloud Sync).
   You can delete single items, clear the whole history, or set it to delete items automatically.</p>
+
+  <h2>iCloud Sync (optional)</h2>
+  <p>iCloud Sync is off until you turn it on in Settings. When it's on, Pastebook keeps your history
+  and snippets the same on your Macs that use the same Apple Account. The data goes to your own
+  private iCloud database through Apple's CloudKit. The developer of Pastebook can't see or access it.
+  The text you copy, text found in images, the app names and your snippets are stored as encrypted
+  fields. If you turn on Advanced Data Protection for iCloud, they are end-to-end encrypted with keys
+  only your devices have. Images are synced only if you choose to (up to 10 MB each). Passwords and other
+  sensitive items, and files copied in Finder, are never synced. Turn iCloud Sync off at any time.
+  You can delete Pastebook's iCloud data in System Settings → [your name] → iCloud.</p>
+
+  <h2>iPhone and iPad</h2>
+  <p><strong>Clipboard:</strong> Pastebook reads the clipboard only when you open it, tap its paste button,
+  or use its keyboard, Share menu or Shortcuts actions. If you set Paste from Other Apps to Allow, iPhone
+  stops asking each time.</p>
+  <p><strong>Pastebook Keyboard:</strong> iPhone asks you to allow Full Access for keyboards that read data
+  from their app. Pastebook's keyboard uses it only to show your Pastebook history and snippets, save the
+  clipboard, and expand your snippet keywords. What you type is never stored, logged or sent anywhere.</p>
+  <p><strong>Widgets:</strong> widgets show your latest clips on your Home Screen. Passwords and other sensitive
+  items are never shown, and widget text is hidden on the Lock Screen while your iPhone is locked.</p>
+  <p><strong>Link titles (optional, off by default):</strong> if you turn on Show link titles, Pastebook
+  visits each copied web link to read the page's title and icon, like a browser would. That website sees a
+  normal request from your device. Titles are stored only on your device and never synced.</p>
+  <p><strong>Paste Stack:</strong> while collecting, a counter shows on your Lock Screen and in the Dynamic
+  Island. Its text is hidden while your iPhone is locked.</p>
+  <p><strong>Face ID:</strong> the optional app lock uses Apple's Face ID or passcode check. Pastebook never
+  sees your face data.</p>
+  <p><strong>Free trial:</strong> the date your trial started is stored in your iCloud and on your device, so it
+  is the same on all your devices. Nothing else is stored there for this.</p>
 
   <h2>Sensitive information</h2>
   <p>Pastebook tries to detect passwords, API keys, private keys and card numbers. When it finds one,
@@ -51,7 +81,7 @@
   <ul>
     <li>No analytics, tracking or advertising</li>
     <li>No account and no sign-in</li>
-    <li>No servers: your clipboard is never uploaded</li>
+    <li>No servers of our own: your clipboard is never sent to us (iCloud Sync uses your own iCloud)</li>
     <li>No data is shared with or sold to anyone</li>
   </ul>
 
